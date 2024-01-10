@@ -11,4 +11,4 @@
 * [36. Valid sudoku](https://leetcode.com/problems/valid-sudoku/description/)
 * [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
 
-[Solutions](https://gist.github.com/ptpam)
+[Solutions](https://gist.github.com/ptpam/41c9315d25de3e2f8921fd440cdbb272)

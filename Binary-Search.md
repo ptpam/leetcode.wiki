@@ -9,4 +9,4 @@
 | Medium     | 33             | Search in rotated sorted array        | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) |
 | Medium     | 981            | Time based key value store            | [Link](https://leetcode.com/problems/time-based-key-value-store/) |
 
-### [Solutions](https://gist.github.com/ptpam/05d689d0fab0c5038fae47b9cfb85581)
+### [Solutions](https://gist.github.com/ptpam/79265b1530fcbb4b402fd09a2a215af7)
